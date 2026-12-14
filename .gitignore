@@ -29,6 +29,5 @@ Thumbs.db
 # TastyIgniter
 .env.testing
 phpunit.dusk.xml
-composer.lock
 /public/vendor
 /storage/clockwork
